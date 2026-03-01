@@ -24,14 +24,6 @@ jobs:
       - name: Install and build site
         uses: withastro/action@v5
 
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: dist
-
   deploy:
     environment: github-pages
     runs-on: ubuntu-latest
